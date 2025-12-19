@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:util="http://www.springframework.org/schema/util"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+
+
+http://www.springframework.org/schema/util
+http://www.springframework.org/schema/util/spring-util.xsd">
+
+    <util:list list-class="java.util.Vector" id="myList">
+        <value>Faisal</value>
+        <value>Aniket</value>
+        <value>Aniket </value>
+        <value>Zaidi</value>
+        <value>asin</value>
+        <null/>
+    </util:list>
+
+    <util:set set-class="java.util.HashSet" id="mySet">
+        <value>8695456696</value>
+        <value>8695456694</value>
+        <value>8695456693 </value>
+        <value>8695456692</value>
+        <value>8695456692</value>
+        <null/>
+    </util:set>
+
+    <util:map map-class="java.util.HashMap" id="myMap">
+        <entry key="Spring Boot" value="4000"/>
+        <entry key="AWS" value="8000"/>
+    </util:map>
+
+    <util:properties id="myProperties">
+        <prop key="spring.datasource.url">jdbc:postgresql://localhost:5432/test</prop>
+        <prop key="spring.datasource.username">test</prop>
+        <prop key="spring.datasource.password">test@123</prop>
+    </util:properties>
+
+    <bean class="com.spring_core.standalone_collection_construction_injection_using_xml.Collection" name="collection">
+
+        <!-- List -->
+        <constructor-arg name="names" ref="myList"/>
+
+        <!-- Set -->
+        <constructor-arg name="phones" ref="mySet"/>
+
+        <!-- Map -->
+        <constructor-arg name="courseWithFeeStructure" ref="myMap"/>
+
+        <!-- Properties -->
+        <constructor-arg name="properties" ref="myProperties"/>
+
+    </bean>
+
+</beans>

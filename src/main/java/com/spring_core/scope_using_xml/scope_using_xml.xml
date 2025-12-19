@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context.xsd">
+    <!-- Simple -->
+
+    <!--   By Default Singleton Scope enable
+           Manually need to configure Prototype Scope
+           request from HttpRequest & session from HttpSession for WebApplication
+           globalsession for Portlet Application
+         -->
+
+    <bean class="com.spring_core.scope_using_xml.Student" name="student" scope="prototype">
+        <property name="studentId">
+            <value>01</value>
+        </property>
+        <property name="studentName">
+            <value>Aniket</value>
+        </property>
+    </bean>
+
+</beans>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:c="http://www.springframework.org/schema/c"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context.xsd">
+    <!-- Simple -->
+    <bean class="com.spring_core.construction_injection_using_xml.Student" name="student">
+        <constructor-arg name="studentId">
+            <value>01</value>
+        </constructor-arg>
+        <constructor-arg name="studentName">
+            <value>Aniket</value>
+        </constructor-arg>
+    </bean>
+
+    <!-- Attribute -->
+    <bean class="com.spring_core.construction_injection_using_xml.Student" name="student2">
+        <constructor-arg name="studentId" value="02"/>
+        <constructor-arg name="studentName" value="Ashraf"/>
+    </bean>
+
+    <!-- C-Schema -->
+    <bean class="com.spring_core.construction_injection_using_xml.Student" name="student3" c:studentId="03" c:studentName="Asin"/>
+</beans>

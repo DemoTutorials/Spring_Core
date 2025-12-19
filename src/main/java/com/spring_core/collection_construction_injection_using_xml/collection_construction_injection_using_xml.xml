@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="com.spring_core.collection_construction_injection_using_xml.Collection" name="collection">
+       <!-- List -->
+        <constructor-arg name="names">
+            <list>
+                <value>Faisal</value>
+                <value>Aniket</value>
+                <value>Aniket </value>
+                <value>Zaidi</value>
+                <value>asin</value>
+                <null/>
+            </list>
+        </constructor-arg>
+
+        <!-- Set -->
+        <constructor-arg name="phones">
+            <set>
+                <value>8695456696</value>
+                <value>8695456694</value>
+                <value>8695456693 </value>
+                <value>8695456692</value>
+                <value>8695456692</value>
+                <null/>
+            </set>
+        </constructor-arg>
+
+        <!-- Map -->
+        <constructor-arg name="courseWithFeeStructure">
+            <map>
+               <entry key="Spring Boot" value="4000"/>
+                <entry key="AWS" value="8000"/>
+            </map>
+        </constructor-arg>
+
+        <!-- Properties -->
+        <constructor-arg name="properties">
+            <props>
+                <prop key="spring.datasource.url">jdbc:postgresql://localhost:5432/test</prop>
+                <prop key="spring.datasource.username">test</prop>
+                <prop key="spring.datasource.password">test@123</prop>
+            </props>
+        </constructor-arg>
+    </bean>
+
+</beans>
